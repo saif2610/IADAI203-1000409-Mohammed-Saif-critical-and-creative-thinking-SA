@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7567D8,100:B8AFF5&height=220&section=header&text=MindPatch&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Digital%20Detox%20%26%20Wellness%20Planner&descAlignY=58" width="100%" alt="MindPatch - Digital Detox and Wellness Planner" />
+<img src="header.svg" width="100%" alt="MindPatch - Digital Detox and Wellness Planner">
 
-<img src="https://readme-typing-svg.demolab.com?font=Manrope&weight=700&size=22&duration=3000&pause=900&color=7567D8&center=true&vCenter=true&width=650&lines=Pause.+Reflect.+Reset.;Check+in+with+your+mood;Notice+your+screen-time+habits;Take+small%2C+gentle+breaks" alt="Pause. Reflect. Reset." />
-
-[![Prototype](https://img.shields.io/badge/Prototype-Figma%20Make-8B5CF6?style=for-the-badge)](https://www.figma.com/make/ovWSQCblKycLgtytdJL6Eq/MindPatch-Wellness-App?t=IqVOlTEmxcRWHriQ-20&fullscreen=1)
-[![Assessment](https://img.shields.io/badge/IBCP-AI%20Summative-7567D8?style=for-the-badge)](#-project-information)
-[![Logic](https://img.shields.io/badge/AI-Rule--Based%20Simulation-64748B?style=for-the-badge)](#-how-the-planner-works)
+**[📱 View Prototype](https://www.figma.com/make/ovWSQCblKycLgtytdJL6Eq/MindPatch-Wellness-App?t=IqVOlTEmxcRWHriQ-20&fullscreen=1)** &nbsp;•&nbsp; **IBCP AI Summative** &nbsp;•&nbsp; **Rule-Based AI Simulation**
 
 </div>
 
@@ -160,7 +156,5 @@ MindPatch was developed as an academic prototype to apply user-centered design, 
 ### 🌿 A small pause can make room for a more mindful day.
 
 *Designed and documented by Mohammed Saif, Jain Vidyalaya IB World School.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:B8AFF5,100:7567D8&height=120&section=footer" width="100%" alt="" />
 
 </div>
