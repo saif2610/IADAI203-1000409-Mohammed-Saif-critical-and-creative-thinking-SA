@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="MindPatch - Digital Detox and Wellness Planner">
+<style>
+text{font-family:Segoe UI,Helvetica,Arial,sans-serif;text-anchor:middle;fill:#fff}
+.w{animation:w 7s ease-in-out infinite alternate}
+@keyframes w{from{transform:translateX(0)}to{transform:translateX(-300px)}}
+.r{opacity:0;animation:r 9s infinite}
+.b{animation-delay:3s}.c{animation-delay:6s}
+@keyframes r{0%{opacity:0;transform:translateY(8px)}6%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6355C4"/><stop offset="1" stop-color="#9B8FE8"/></linearGradient><clipPath id="k"><rect width="900" height="260" rx="20"/></clipPath></defs>
+<g clip-path="url(#k)">
+<rect width="900" height="260" fill="url(#g)"/>
+<path class="w" fill="#fff" fill-opacity=".16" d="M0 215Q150 180 300 215T600 215T900 215T1200 215V260H0Z"/>
+<text x="450" y="95" font-size="60" font-weight="800">MindPatch</text>
+<text x="450" y="135" font-size="22">Digital Detox &amp; Wellness Planner</text>
+<text class="r" x="450" y="183" font-size="20" font-weight="600">Pause. Reflect. Reset.</text>
+<text class="r b" x="450" y="183" font-size="20" font-weight="600">Check in with your mood</text>
+<text class="r c" x="450" y="183" font-size="20" font-weight="600">Take small, gentle breaks</text>
+</g>
+</svg>
